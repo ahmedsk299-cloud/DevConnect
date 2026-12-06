@@ -1,0 +1,19 @@
+
+# Python files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Private environment files
+.env
+.env.*
+!.env.example
+
+# Local editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local database backups
+*.sql
